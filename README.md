@@ -122,7 +122,6 @@ inkflow/
 │   └── preview-savings.jpg             # Saving goals screenshot
 ├── public/
 │   ├── favicon.ico
-│   ├── placeholder.svg
 │   └── robots.txt
 ├── src/
 │   ├── components/
@@ -137,7 +136,7 @@ inkflow/
 │   │   │   ├── TransactionComposer.tsx # Transaction creation modal and form
 │   │   │   ├── RecentTransactions.tsx  # Searchable and filterable ledger table
 │   │   │   └── MobileNav.tsx           # Mobile bottom navigation bar
-│   │   ├── ui/                         # 49 Radix-based UI primitives
+│   │   ├── ui/                         # 5 UI primitives (button, sonner, toast, toaster, tooltip)
 │   │   └── NavLink.tsx
 │   ├── context/
 │   │   └── FinanceContext.tsx          # State provider and localStorage persistence
